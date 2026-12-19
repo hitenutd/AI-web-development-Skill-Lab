@@ -1,0 +1,6 @@
+{
+  "name": "Semester Wrapped",
+  "description": "Turn your top 5 semester memories, songs, and achievements into a shareable recap card.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

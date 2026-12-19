@@ -1,0 +1,78 @@
+@import "tailwindcss";
+@import "@fontsource/fraunces/latin-400.css";
+@import "@fontsource/fraunces/latin-400-italic.css";
+@import "@fontsource/fraunces/latin-600.css";
+@import "@fontsource/fraunces/latin-700.css";
+@import "@fontsource/dm-sans/latin-400.css";
+@import "@fontsource/dm-sans/latin-500.css";
+@import "@fontsource/dm-sans/latin-600.css";
+@import "@fontsource/dm-sans/latin-700.css";
+@import "@fontsource/ibm-plex-mono/latin-400.css";
+@import "@fontsource/ibm-plex-mono/latin-500.css";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #f5f3ef;
+    color: #181715;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  button,
+  [role="button"] {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+}
+
+.card-theme-editorial-paper {
+  background-color: #faf7f2;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 15% 0%, rgba(235, 224, 206, 0.45), transparent 70%),
+    radial-gradient(ellipse 70% 55% at 95% 100%, rgba(226, 217, 203, 0.42), transparent 68%);
+}
+
+.card-theme-midnight-glow {
+  background-color: #0d0f14;
+  background-image:
+    radial-gradient(circle at 86% 12%, rgba(72, 92, 138, 0.36) 0%, transparent 52%),
+    radial-gradient(circle at 12% 88%, rgba(118, 72, 88, 0.3) 0%, transparent 54%),
+    radial-gradient(circle at 50% 48%, rgba(42, 52, 74, 0.22) 0%, transparent 65%);
+}
+
+.card-theme-campus-retro {
+  background-color: #f1eee3;
+  background-image:
+    radial-gradient(circle at 92% 94%, rgba(76, 102, 87, 0.1) 0%, transparent 45%),
+    radial-gradient(circle at 8% 8%, rgba(199, 109, 77, 0.06) 0%, transparent 40%);
+}
+
+.card-theme-gradient-aura {
+  background-color: #f4f0f8;
+  background-image:
+    radial-gradient(circle at 14% 12%, rgba(214, 202, 244, 0.92) 0%, transparent 56%),
+    radial-gradient(circle at 88% 18%, rgba(248, 214, 198, 0.88) 0%, transparent 54%),
+    radial-gradient(circle at 20% 88%, rgba(198, 232, 226, 0.9) 0%, transparent 58%),
+    radial-gradient(circle at 84% 82%, rgba(232, 215, 245, 0.78) 0%, transparent 52%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
